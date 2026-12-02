@@ -1,0 +1,29 @@
+{
+  "launch_browser": true,
+  "cdp_port": 9222,
+  "browser_path": "",
+  "user_data_dir": "chrome-profile",
+  "profile_directory": "Default",
+  "searches": [],
+  "keywords": [
+    "backend developer",
+    ".NET"
+  ],
+  "auto_searches": true,
+  "remote_only": false,
+  "max_pages_per_search": 3,
+  "max_applications_per_day": 10,
+  "min_delay_ms": 5000,
+  "max_delay_ms": 12000,
+  "dry_run": true,
+  "list_only": false,
+  "log_file": "applied.csv",
+  "screenshot_on_error": true,
+  "interactive": true,
+  "resume_path": "",
+  "application_interval_ms": 900000,
+  "language": "Português",
+  "country": "",
+  "city": "",
+  "postal_code": ""
+}

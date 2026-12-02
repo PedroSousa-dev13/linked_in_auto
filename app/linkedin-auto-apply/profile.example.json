@@ -1,0 +1,43 @@
+{
+  "answers": [
+    {
+      "match": ["first name", "primeiro nome"],
+      "value": "Ana"
+    },
+    {
+      "match": ["last name", "sobrenome", "ultimo nome"],
+      "value": "Silva"
+    },
+    {
+      "match": ["email", "e-mail"],
+      "value": "ana.silva@mail.pt"
+    },
+    {
+      "match": ["phone", "telefone", "telemovel", "mobile"],
+      "value": "+351 912345678"
+    },
+    {
+      "match": ["linkedin", "portfolio", "github"],
+      "value": "https://www.linkedin.com/in/exemplo"
+    },
+    {
+      "match": ["salary", "salario", "pretensao"],
+      "value": "Negociável"
+    },
+    {
+      "match": ["years of experience", "anos de experiencia"],
+      "value": "3"
+    }
+  ],
+  "choices": [
+    {
+      "match": ["sponsorship", "patrocinio"],
+      "answer": "No"
+    },
+    {
+      "match": ["authorized to work", "autorizado a trabalhar"],
+      "answer": "Yes"
+    }
+  ],
+  "skip_keywords": ["estágio", "estagio", "voluntariado", "unpaid"]
+}
